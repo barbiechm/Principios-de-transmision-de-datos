@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe: Principios de Transmisión de Datos</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.6;
+            margin: 40px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 20px 40px; /* Más padding horizontal */
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra sutil */
+        }
+        p {
+            text-align: justify;
+        }
+        ul, ol {
+            padding-left: 40px;
+        }
+        
+        /* --- ESTILOS DE ENCABEZADO --- */
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 24px;
+            margin: 0;
+        }
+        h2 {
+            font-size: 20px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+            margin-top: 40px; /* Más espacio entre secciones */
+        }
+        h3 {
+            font-size: 18px;
+            font-style: italic;
+            margin-top: 25px;
+        }
+
+        /* --- ESTILOS DEL ÍNDICE DINÁMICO --- */
+        .toc {
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            padding: 10px 20px;
+            margin-bottom: 30px;
+        }
+        .toc h3 {
+            text-align: center;
+            border-bottom: 1px solid #ccc;
+            font-style: normal; /* Quitamos la cursiva para el título del índice */
+            margin-top: 5px;
+        }
+        .toc ul {
+            list-style-type: none; /* Quitamos las viñetas */
+            padding-left: 0;
+        }
+        .toc li {
+            margin: 5px 0;
+        }
+        .toc li a {
+            text-decoration: none; /* Quitamos el subrayado */
+            color: #0056b3; /* Un azul más profesional */
+            font-weight: bold;
+        }
+        .toc li a:hover {
+            text-decoration: underline; /* Subrayado solo al pasar el mouse */
+            color: #000;
+        }
+
+        /* --- ESTILOS DE BIBLIOGRAFÍA Y ENLACES --- */
+        .fuentes ul {
+            list-style-type: disc;
+        }
+        .fuentes a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        .fuentes a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- ESTILOS DEL PIE DE PÁGINA --- */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ccc;
+            font-size: 14px;
+            color: #777;
+        }
+        .footer a {
+            color: #555;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+            color: #000;
+        }
+    </style>
+</head>
+<body id="top"> <div class="container">
+        
+        <div class="header">
+            <h1>Informe Académico</h1>
+            <p><strong>Nombre:</strong> Barbara Chacin</p>
+            <p><strong>Cédula:</strong> 31692183</p>
+            <p><strong>Asignatura:</strong>Teleprocesos</p>
+            <p><strong>Fecha:</strong> 24 de Octubre de 2025</p>
+        </div>
+
+        <div class="toc">
+            <h3>Índice de Contenido</h3>
+            <ul>
+                <li><a href="#intro">Introducción: ¿Qué es la Transmisión de Datos?</a></li>
+                <li><a href="#componentes">1. Componentes Fundamentales del Proceso</a></li>
+                <li><a href="#senales">2. Señales: El Vehículo de los Datos</a>
+                    <ul>
+                        <li><a href="#analogica">2.1. Señal Analógica</a></li>
+                        <li><a href="#digital">2.2. Señal Digital</a></li>
+                    </ul>
+                </li>
+                <li><a href="#modos">3. Modos de Transmisión (Direccionalidad)</a>
+                    <ul>
+                        <li><a href="#simplex">3.1. Simplex</a></li>
+                        <li><a href="#half-duplex">3.2. Half-Duplex</a></li>
+                        <li><a href="#full-duplex">3.3. Full-Duplex</a></li>
+                    </ul>
+                </li>
+                <li><a href="#metodos">4. Métodos de Transmisión (Serial vs. Paralelo)</a></li>
+                <li><a href="#medios">5. Medios de Transmisión (Guiados y No Guiados)</a></li>
+                <li><a href="#fuentes">6. Fuentes y Bibliografía</a></li>
+            </ul>
+        </div>
+        <h2 id="intro">Introducción: ¿Qué es la Transmisión de Datos?</h2>
+        <p>
+            La <strong>Transmisión de Datos</strong> es el proceso físico de transferir información digital (representada como un flujo de bits, 0s y 1s) de un punto a otro (punto a punto) o de un punto a varios (punto a multipunto). Esta transferencia se realiza a través de un canal de comunicación y requiere la conversión de los bits en una señal de energía (eléctrica, lumínica o electromagnética) que pueda viajar a través del medio físico seleccionado.
+        </p>
+        <p>
+            El objetivo de este campo de estudio es lograr una transmisión que sea <strong>eficiente</strong> (alta velocidad), <strong>confiable</strong> (baja tasa de errores) y <strong>segura</strong>.
+        </p>
+
+        <h2 id="componentes">1. Componentes Fundamentales del Proceso</h2>
+        <p>
+            Toda comunicación de datos, sin importar su complejidad, involucra cinco componentes básicos:
+        </p>
+        <ol>
+            <li><strong>Emisor (Fuente):</strong> El dispositivo que origina los datos y los envía (ej. una computadora, un teléfono móvil).</li>
+            <li><strong>Receptor (Destino):</strong> El dispositivo que recibe los datos (ej. un servidor, una impresora, otra computadora).</li>
+            <li><strong>Mensaje:</strong> La información o datos que se están transmitiendo (ej. un archivo, un correo electrónico, una llamada de voz).</li>
+            <li><strong>Medio:</strong> El camino físico a través del cual viaja la señal desde el emisor hasta el receptor (ej. cable de cobre, fibra óptica, el aire).</li>
+            <li><strong>Protocolo:</strong> Un conjunto de reglas y convenciones que gobiernan la comunicación. Es el "idioma" que ambos, emisor y receptor, acuerdan usar para poder entenderse (ej. TCP/IP, HTTP).</li>
+        </ol>
+
+        <h2 id="senales">2. Señales: El Vehículo de los Datos</h2>
+        <p>
+            Los datos (bits) no pueden viajar por sí solos; deben ser "montados" en una señal de energía. Existen dos tipos de señales:
+        </p>
+
+        <h3 id="analogica">2.1. Señal Analógica</h3>
+        <p>
+            Es una onda continua que varía suavemente en el tiempo, sin interrupciones. Sus propiedades (como la amplitud o la frecuencia) pueden tomar un número infinito de valores. La voz humana y la música son ejemplos naturales de señales analógicas. Aunque son susceptibles al ruido y la distorsión, son ideales para transmitir por medios como las ondas de radio.
+        </p>
+        
+        <h3 id="digital">2.2. Señal Digital</h3>
+        <p>
+            Es una señal discreta, no continua. Solo puede tomar un número finito de valores definidos, comúnmente dos: un nivel de voltaje alto (para representar un '1') y un nivel de voltaje bajo (para representar un '0'). Las computadoras operan exclusivamente con señales digitales. Estas señales son mucho más robustas frente al ruido, ya que el receptor solo necesita distinguir entre dos estados, facilitando la regeneración de la señal sin errores.
+        </p>
+
+        <h2 id="modos">3. Modos de Transmisión (Direccionalidad)</h2>
+        <p>
+            Los modos de transmisión definen la dirección del flujo de la señal entre dos dispositivos conectados.
+        </p>
+
+        <h3 id="simplex">3.1. Simplex</h3>
+        <p>
+            La comunicación es unidireccional, como en una calle de un solo sentido. Un dispositivo solo puede emitir y el otro solo puede recibir. No hay forma de enviar una respuesta.
+            <br><em>Ejemplo: Una transmisión de radio FM o la televisión tradicional.</em>
+        </p>
+
+        <h3 id="half-duplex">3.2. Half-Duplex (Semidúplex)</h3>
+        <p>
+            Cada dispositivo puede transmitir y recibir, pero <strong>no al mismo tiempo</strong>. La comunicación es bidireccional, pero por turnos.
+            <br><em>Ejemplo: Un walkie-talkie (presionas para hablar, sueltas para escuchar).</em>
+        </p>
+
+        <h3 id="full-duplex">3.3. Full-Duplex (Dúplex Completo)</h3>
+        <p>
+            Ambos dispositivos pueden transmitir y recibir <strong>simultáneamente</strong>. Es el modo más eficiente de comunicación bidireccional, ya que el canal se divide para permitir el tráfico en ambas direcciones al mismo tiempo.
+            <br><em>Ejemplo: Una llamada telefónica o una videoconferencia.</em>
+        </p>
+
+        <h2 id="metodos">4. Métodos de Transmisión (Serial vs. Paralelo)</h2>
+        <p>
+            Esto describe cómo se envían los bits (0s y 1s) a través del medio.
+        </p>
+        <ul>
+            <li><strong>Transmisión en Paralelo:</strong> Se envían múltiples bits (usualmente 8 bits, o un byte) al mismo tiempo, cada uno por un canal o cable separado. Es muy rápido, pero costoso y solo es efectivo en distancias muy cortas (ej. cables de impresoras antiguas).</li>
+            <li><strong>Transmisión en Serie:</strong> Los bits se envían uno tras otro, secuencialmente, a través de un solo canal. Aunque es más lenta que la paralela en teoría, es mucho más confiable en largas distancias y es el estándar para casi todas las comunicaciones modernas (ej. USB, Ethernet, Wi-Fi).</li>
+        </ul>
+
+        <h2 id="medios">5. Medios de Transmisión (Guiados y No Guiados)</h2>
+        <p>
+            El medio de transmisión es el camino físico por donde viaja la señal.
+        </p>
+        <ul>
+            <li><strong>Medios Guiados:</strong> Proporcionan un camino físico tangible para la señal.
+                <ul>
+                    <li><strong>Par Trenzado:</strong> (Ej. Cable de red Ethernet). Usa cables de cobre trenzados para reducir la interferencia.</li>
+                    <li><strong>Cable Coaxial:</strong> (Ej. Cable de TV antiguo). Tiene un núcleo de cobre rodeado por un blindaje que lo protege del ruido.</li>
+                    <li><strong>Fibra Óptica:</strong> Transmite datos como pulsos de luz a través de finos hilos de vidrio. Es el medio guiado más rápido e inmune a la interferencia eléctrica.</li>
+                </ul>
+            </li>
+            <li><strong>Medios No Guiados:</strong> Transmiten la señal a través del aire o el vacío, sin un conductor físico.
+                <ul>
+                    <li><strong>Ondas de Radio:</strong> (Ej. Wi-Fi, Bluetooth, Radio FM). Se propagan en todas direcciones.</li>
+                    <li><strong>Microondas:</strong> (Ej. Enlaces satelitales, 4G/5G). Son más direccionales que las ondas de radio.</li>
+                    <li><strong>Infrarrojo:</strong> (Ej. Controles remotos de TV). Para distancias muy cortas y línea de vista.</li>
+                </ul>
+            </li>
+        </ul>
+
+
+        <h2 id="fuentes">6. Fuentes y Bibliografía</h2>
+        <div class="fuentes">
+            <ul>
+                <li>Stallings, W. (2017). <em>Data and Computer Communications</em> (10th ed.). Pearson.</li>
+                <li>Tanenbaum, A. S., & Wetherall, D. J. (2011). <em>Computer Networks</em> (5th ed.). Prentice Hall.</li>
+                <li>
+                    <a href="https://es.wikipedia.org/wiki/Transmisi%C3%B3n_de_datos" target="_blank">
+                        Wikipedia: Transmisión de Datos
+                    </a> (Consulta: 24 de octubre de 2025)
+                </li>
+            </ul>
+        </div>
+        <div class="footer">
+            <p><a href="#top">Volver al inicio</a></p>
+            <p>Fin del Informe.</p>
+        </div>
+    </div>
+
+</body>
+</html>
